@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://blbischer.github.io/c7company-site/sitemap.xml
