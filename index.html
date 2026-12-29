@@ -40,8 +40,47 @@
       "image": "https://blbischer.github.io/c7company-site/og-image.png",
       "description": "Woman-owned small business delivering facilities support, custodial, grounds maintenance, moving and relocation, supply and logistics, and administrative support services to federal agencies.",
       "areaServed": "United States",
-      "knowsAbout": ["Facilities support services", "Janitorial and custodial services", "Grounds maintenance", "Moving and relocation", "Supply and logistics support", "Administrative support services"],
-      "founder": {"@type": "Person", "name": "Courtney Cline"}
+      "knowsAbout": [
+        "Facilities support services",
+        "Janitorial and custodial services",
+        "Grounds maintenance",
+        "Moving and relocation",
+        "Supply and logistics support",
+        "Administrative support services"
+      ],
+      "founder": {
+        "@type": "Person",
+        "@id": "https://blbischer.github.io/c7company-site/#courtney-cline",
+        "name": "Courtney Cline",
+        "jobTitle": "Founder & Owner",
+        "description": "Founder and owner of C7 Company, LLC; Manager, Real Estate Services Group at Panattoni Development Company; California-licensed real estate broker.",
+        "worksFor": {
+          "@id": "https://blbischer.github.io/c7company-site/#organization"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/courtney-cline-495698103"
+        ]
+      },
+      "employee": [
+        {
+          "@id": "https://blbischer.github.io/c7company-site/#courtney-cline"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://blbischer.github.io/c7company-site/#benjamin-bischer",
+          "name": "Benjamin Bischer",
+          "alternateName": "Ben Bischer",
+          "jobTitle": "Operations & Federal Contracting",
+          "description": "Supports C7 Company with operations and federal contracting. U.S. Marine Corps Scout Sniper veteran (2008–2013) and California State Fire Marshal HAZMAT Specialist.",
+          "worksFor": {
+            "@id": "https://blbischer.github.io/c7company-site/#organization"
+          },
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "University of Southern California"
+          }
+        }
+      ]
     },
     {
       "@type": "WebSite",
@@ -49,7 +88,9 @@
       "url": "https://blbischer.github.io/c7company-site/",
       "name": "C7 Company, LLC",
       "description": "Commercial services for federal agencies.",
-      "publisher": {"@id": "https://blbischer.github.io/c7company-site/#organization"},
+      "publisher": {
+        "@id": "https://blbischer.github.io/c7company-site/#organization"
+      },
       "inLanguage": "en-US"
     },
     {
@@ -57,8 +98,12 @@
       "@id": "https://blbischer.github.io/c7company-site/#webpage",
       "url": "https://blbischer.github.io/c7company-site/",
       "name": "C7 Company, LLC | Commercial Services for Federal Agencies",
-      "isPartOf": {"@id": "https://blbischer.github.io/c7company-site/#website"},
-      "about": {"@id": "https://blbischer.github.io/c7company-site/#organization"},
+      "isPartOf": {
+        "@id": "https://blbischer.github.io/c7company-site/#website"
+      },
+      "about": {
+        "@id": "https://blbischer.github.io/c7company-site/#organization"
+      },
       "description": "C7 Company, LLC is a woman-owned small business delivering facilities support, custodial, grounds maintenance, moving and relocation, supply and logistics, and administrative support services to federal agencies.",
       "inLanguage": "en-US"
     }
@@ -207,6 +252,22 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .strip div.item{border-left:0;padding-left:0;border-top:1px solid #2a625e !important}
   .strip div.item:first-child{border-top:0 !important}
 }
+
+/* Team */
+.team-head{margin:52px 0 22px;padding-top:36px;border-top:1px solid #2a625e}
+.team-head h3{color:#fff;font-size:1.6rem;font-weight:600}
+.team{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+.team .person{background:var(--ink-2);border:1px solid #2a625e;border-top:4px solid var(--accent);border-radius:14px;padding:30px}
+.team .person-top{display:flex;align-items:center;gap:16px;margin-bottom:20px}
+.team .mono{width:60px;height:60px;flex:none;border-radius:50%;background:var(--accent-soft);color:var(--ink);display:grid;place-items:center;font-family:Fraunces,serif;font-weight:700;font-size:1.3rem}
+.team h3{color:#fff;font-size:1.3rem;font-weight:600;margin:0}
+.team .role{color:var(--accent);font-size:.88rem;font-weight:600;margin:5px 0 0;letter-spacing:.03em}
+.team p{color:#c9dad7;font-size:.96rem}
+.team .person-list{list-style:none;margin-top:20px;padding-top:8px;font-size:.9rem;color:#e6efed}
+.team .person-list li{padding:9px 0 9px 18px;position:relative;border-bottom:1px solid #2a625e}
+.team .person-list li:last-child{border-bottom:0;padding-bottom:0}
+.team .person-list li::before{content:"";position:absolute;left:0;top:17px;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+@media (max-width:760px){.team{grid-template-columns:1fr}.team .person{padding:24px}.team-head{margin-top:36px}}
 </style>
 </head>
 <body>
@@ -361,20 +422,49 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 </section>
 
 <section id="about" class="dark">
-  <div class="wrap about">
+  <div class="wrap">
+   <div class="about" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));align-items:end">
     <div>
       <div class="eyebrow">About C7 Company</div>
       <h2 style="font-size:clamp(1.9rem,3.2vw,2.6rem);font-weight:600;margin:12px 0 18px;color:#fff">A woman-owned small business serving the federal government.</h2>
-      <p>C7 Company, LLC is a California limited liability company founded and led by Courtney Cline. We provide commercial services to federal agencies, combining hands-on contract management with a network of qualified service providers.</p>
-      <p>Our goal is straightforward: dependable service, responsive communication, and facilities that support the mission of the agencies we serve.</p>
+      <p>C7 Company, LLC is a California limited liability company owned and led by Courtney Cline. We provide commercial services to federal agencies, combining hands-on contract management with a network of qualified service providers.</p>
+    </div>
+    <div>
+      <p>Behind every contract is a team of people who need their workplace to function, day in and day out. We take that responsibility personally, and we built C7 around dependable service, clear communication, and care for the facilities that support our customers' missions.</p>
+    </div>
+   </div>
+
+   <div class="team-head">
+     <h3>Meet the Team</h3>
+   </div>
+   <div class="team">
+    <div class="person">
+      <div class="person-top">
+        <div class="mono" aria-hidden="true">CC</div>
+        <div><h3>Courtney Cline</h3>
+        <div class="role">Founder &amp; Owner</div></div>
+      </div>
+      <p>Courtney owns and directs C7 Company, where she oversees contract management, partner coordination, and customer relationships. She has held a California real estate license since 2016 and is now a California-licensed real estate broker. She also works as Manager, Real Estate Services Group, at Panattoni Development Company, a commercial real estate developer specializing in industrial, office, and build-to-suit projects.</p>
+      <ul class="person-list">
+        <li>Manager, Real Estate Services Group, Panattoni Development Company</li>
+        <li>California Real Estate Broker, Department of Real Estate</li>
+        <li>Education: University of Southern California</li>
+      </ul>
     </div>
     <div class="person">
-      <div class="mono" aria-hidden="true">CC</div>
-      <h3>Courtney Cline</h3>
-      <div class="role">Founder &amp; Owner</div>
-      <!-- PLACEHOLDER: add a short owner bio (background, experience) once Courtney provides it. -->
-      <p>Courtney leads C7 Company and is responsible for contract management, partner coordination, and customer relationships.</p>
+      <div class="person-top">
+        <div class="mono" aria-hidden="true">BB</div>
+        <div><h3>Benjamin Bischer</h3>
+        <div class="role">Operations &amp; Federal Contracting</div></div>
+      </div>
+      <p>Ben supports Courtney with day-to-day operations and federal contracting. A U.S. Marine Corps Scout Sniper veteran (2008&ndash;2013), he previously worked for the Camp Pendleton Fire Department (DoD) and is a California State Fire Marshal HAZMAT Specialist. He is also a Partner at Bischer Safes &amp; Secure Locksmith, LLC, an SBA VetCert service-disabled veteran-owned small business, and Principal of Bischer Group. Through that prior work, he gained federal contracting experience at military sites including Andersen AFB (Guam), JBSA-Lackland, and MCAS New River.</p>
+      <ul class="person-list">
+        <li>BS in Business Administration (Finance), University of Southern California</li>
+        <li>Lockmasters-trained GSA Safe &amp; Vault Technician &amp; Inspector; locksmith licenses in California, North Carolina, and Virginia</li>
+        <li>Training: Lockmasters SCIF Acoustical &amp; RF Door Installation; Singularity SCIF/SAPF Planning, Design &amp; Construction</li>
+      </ul>
     </div>
+   </div>
   </div>
 </section>
 
