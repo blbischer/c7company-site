@@ -47,39 +47,6 @@
         "Moving and relocation",
         "Supply and logistics support",
         "Administrative support services"
-      ],
-      "founder": {
-        "@type": "Person",
-        "@id": "https://c7-company.com/#courtney-cline",
-        "name": "Courtney Cline",
-        "jobTitle": "Founder & Owner",
-        "description": "Founder and owner of C7 Company, LLC; Finance Manager at Panattoni Development Company; California-licensed real estate broker since 2021.",
-        "worksFor": {
-          "@id": "https://c7-company.com/#organization"
-        },
-        "sameAs": [
-          "https://www.linkedin.com/in/courtney-cline-495698103"
-        ]
-      },
-      "employee": [
-        {
-          "@id": "https://c7-company.com/#courtney-cline"
-        },
-        {
-          "@type": "Person",
-          "@id": "https://c7-company.com/#benjamin-bischer",
-          "name": "Benjamin Bischer",
-          "alternateName": "Ben Bischer",
-          "jobTitle": "Operations & Federal Contracting",
-          "description": "Supports C7 Company with operations and federal contracting. Former credit analyst at Pacific Life and Western Alliance Bank, with a BS in Business Administration (Finance) from the University of Southern California. Partner at Bischer Safes & Secure Locksmith, LLC and Principal of Bischer Group. U.S. Marine Corps veteran (2008–2013).",
-          "worksFor": {
-            "@id": "https://c7-company.com/#organization"
-          },
-          "alumniOf": {
-            "@type": "CollegeOrUniversity",
-            "name": "University of Southern California"
-          }
-        }
       ]
     },
     {
@@ -105,6 +72,23 @@
         "@id": "https://c7-company.com/#organization"
       },
       "description": "C7 Company, LLC is a woman-owned small business delivering facilities support, custodial, grounds maintenance, moving and relocation, supply and logistics, and administrative support services to federal agencies.",
+      "inLanguage": "en-US",
+      "dateModified": "2026-12-30",
+      "hasPart": [
+        {
+          "@id": "https://c7-company.com/c7-capability-statement.pdf"
+        }
+      ]
+    },
+    {
+      "@type": "DigitalDocument",
+      "@id": "https://c7-company.com/c7-capability-statement.pdf",
+      "name": "C7 Company, LLC Capability Statement",
+      "url": "https://c7-company.com/c7-capability-statement.pdf",
+      "encodingFormat": "application/pdf",
+      "publisher": {
+        "@id": "https://c7-company.com/#organization"
+      },
       "inLanguage": "en-US"
     }
   ]
@@ -196,13 +180,6 @@ section{padding:96px 0}
 .checks strong{display:block;color:var(--ink);font-size:1.02rem;margin-bottom:3px}
 .checks span{color:var(--muted);font-size:.94rem}
 
-.about{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:start}
-.about p{color:#b3c8c5;font-size:1.02rem;margin-bottom:16px}
-.about .person{background:var(--ink-2);border:1px solid #2a625e;border-top:4px solid var(--accent);border-radius:14px;padding:30px}
-.about .person .mono{width:64px;height:64px;border-radius:50%;background:var(--accent-soft);color:var(--ink);display:grid;place-items:center;font-family:Fraunces,serif;font-weight:700;font-size:1.4rem;margin-bottom:16px}
-.about .person h3{color:#fff;font-size:1.3rem;font-weight:600}
-.about .person .role{color:var(--accent);font-size:.85rem;font-weight:600;margin:4px 0 14px;letter-spacing:.03em}
-.about .person p{font-size:.95rem;margin:0}
 
 .serve{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .serve div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px}
@@ -227,7 +204,7 @@ footer{background:#0a2b2a;color:#8fada9;font-size:.85rem;padding:32px 0}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 @media (max-width:960px){
-  .hero .wrap,.diff,.about,.contact{grid-template-columns:1fr;gap:40px}
+  .hero .wrap,.diff,.contact{grid-template-columns:1fr;gap:40px}
   .grid3,.serve{grid-template-columns:1fr 1fr}
   .steps{grid-template-columns:1fr 1fr}
   .strip .wrap{grid-template-columns:1fr 1fr}
@@ -253,21 +230,65 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .strip div.item:first-child{border-top:0 !important}
 }
 
-/* Team */
-.team-head{margin:52px 0 22px;padding-top:36px;border-top:1px solid #2a625e}
-.team-head h3{color:#fff;font-size:1.6rem;font-weight:600}
-.team{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
-.team .person{background:var(--ink-2);border:1px solid #2a625e;border-top:4px solid var(--accent);border-radius:14px;padding:30px}
-.team .person-top{display:flex;align-items:center;gap:16px;margin-bottom:20px}
-.team .mono{width:60px;height:60px;flex:none;border-radius:50%;background:var(--accent-soft);color:var(--ink);display:grid;place-items:center;font-family:Fraunces,serif;font-weight:700;font-size:1.3rem}
-.team h3{color:#fff;font-size:1.3rem;font-weight:600;margin:0}
-.team .role{color:var(--accent);font-size:.88rem;font-weight:600;margin:5px 0 0;letter-spacing:.03em}
-.team p{color:#c9dad7;font-size:.96rem}
-.team .person-list{list-style:none;margin-top:20px;padding-top:8px;font-size:.9rem;color:#e6efed}
-.team .person-list li{padding:9px 0 9px 18px;position:relative;border-bottom:1px solid #2a625e}
-.team .person-list li:last-child{border-bottom:0;padding-bottom:0}
-.team .person-list li::before{content:"";position:absolute;left:0;top:17px;width:7px;height:7px;border-radius:50%;background:var(--accent)}
-@media (max-width:760px){.team{grid-template-columns:1fr}.team .person{padding:24px}.team-head{margin-top:36px}}
+
+/* Capability statement and teaming partners */
+.capdoc{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
+.capdoc .sec-head{margin-bottom:28px}
+.capdoc-actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.capdoc-actions small{color:#b3c8c5;font-size:.9rem}
+.doc-preview{background:var(--paper);border-radius:14px;overflow:hidden;color:var(--text);box-shadow:0 18px 40px rgba(0,0,0,.2);text-decoration:none;display:block;max-width:440px;width:100%;justify-self:center;transition:transform .15s}
+.doc-preview:hover{transform:translateY(-3px)}
+.doc-preview .dp-head{background:var(--ink-2);border-bottom:4px solid var(--accent);padding:24px;display:flex;align-items:center;gap:14px;color:#fff}
+.doc-preview .dp-head svg{width:44px;height:44px;background:var(--ink);border-radius:10px;flex:none}
+.doc-preview .dp-head strong{display:block;font:600 1.4rem/1.2 Fraunces,Georgia,serif}
+.doc-preview .dp-head span{font-size:.78rem;color:#c9dad7}
+.doc-preview .dp-body{padding:24px}
+.doc-preview ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.doc-preview li{background:#fff;border:1px solid var(--line);border-radius:8px;padding:13px 14px;font-size:.88rem;font-weight:500;color:var(--ink)}
+.doc-preview .dp-foot{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:.84rem;color:var(--muted)}
+.partner-layout{display:grid;grid-template-columns:.72fr 1.28fr;gap:56px;align-items:start}
+.partner-layout .sec-head{margin-bottom:24px}
+.partner-list{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.partner-list li{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font-size:.88rem;color:var(--ink)}
+.partner-note{margin-top:24px;color:var(--muted);font-size:.92rem}
+.partner-form{background:#fff;border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:14px;padding:32px;min-width:0}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 16px}
+.form-grid>div,.form-grid fieldset{min-width:0}
+.full{grid-column:1/-1}
+.partner-form label,.partner-form legend{display:block;font-size:.9rem;font-weight:600;color:var(--ink);margin-bottom:6px}
+.partner-form .opt{font-weight:400;color:var(--muted);font-size:.8rem}
+.partner-form input:not([type=checkbox]),.partner-form textarea{width:100%;font:inherit;font-size:.95rem;color:var(--text);background:#fff;border:1px solid #bfb5a5;border-radius:8px;padding:10px 12px;line-height:1.5}
+.partner-form textarea{resize:vertical;min-height:90px}
+.partner-form input:focus,.partner-form textarea:focus{outline:2px solid var(--ink);outline-offset:1px;border-color:var(--ink)}
+.partner-form fieldset{border:0;padding:0;margin:0}
+.partner-form legend{padding:0;margin-bottom:8px}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.choices.types{display:flex;flex-wrap:wrap}
+.choices.types .choice{flex:1 0 auto;white-space:nowrap}
+.partner-form .choice{display:flex;align-items:center;gap:9px;margin:0;padding:9px 11px;border:1px solid var(--line);border-radius:8px;font-weight:400;font-size:.88rem;color:var(--text);cursor:pointer;line-height:1.3;background:var(--paper)}
+.partner-form .choice:has(input:checked){border-color:var(--ink);background:#e6efed}
+.choice input{width:16px;height:16px;flex:none;accent-color:var(--ink);margin:0}
+.required-note{font-size:.84rem;color:var(--muted);margin-bottom:18px}
+.partner-form button{font-family:inherit;cursor:pointer;margin-top:24px}
+.form-submit-note{margin-top:12px;color:var(--muted);font-size:.85rem}
+.form-status{color:var(--ink);font-size:.9rem;margin-top:10px}
+.form-status:empty{display:none}
+.serve{margin-bottom:0}
+@media (max-width:1080px){.nav ul{gap:18px}}
+@media (min-width:761px) and (max-width:1100px){.nav ul{display:none}.menu-btn{display:block}}
+@media (min-width:761px) and (max-width:1100px){.nav ul.open{display:flex;position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:0;background:var(--ink);padding:8px 24px 16px}.nav ul a{padding:10px 0}}
+@media (max-width:960px){
+ .capdoc,.partner-layout{grid-template-columns:1fr;gap:40px}
+ .partner-form{padding:24px}
+}
+@media (max-width:760px){.nav ul{gap:0}}
+@media (max-width:560px){
+ .form-grid,.choices{grid-template-columns:1fr}
+ .choices.types{grid-template-columns:1fr 1fr}
+ .partner-form{padding:20px 16px}
+ .doc-preview ul{grid-template-columns:1fr}
+ .partner-form button{width:100%}
+}
 </style>
 </head>
 <body>
@@ -297,7 +318,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       <li><a href="#services">Services</a></li>
       <li><a href="#approach">Approach</a></li>
       <li><a href="#why">Why C7</a></li>
-      <li><a href="#about">About</a></li>
+      <li><a href="#capability-statement">Capability Statement</a></li>
+      <li><a href="#teaming">Teaming Partners</a></li>
       <li><a href="#naics">NAICS</a></li>
       <li><a class="btn" href="#contact">Contact</a></li>
     </ul>
@@ -421,50 +443,95 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   </div>
 </section>
 
-<section id="about" class="dark">
-  <div class="wrap">
-   <div class="about" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));align-items:end">
+<section id="capability-statement" class="dark">
+  <div class="wrap capdoc">
     <div>
-      <div class="eyebrow">About C7 Company</div>
-      <h2 style="font-size:clamp(1.9rem,3.2vw,2.6rem);font-weight:600;margin:12px 0 18px;color:#fff">A woman-owned small business serving the federal government.</h2>
-      <p>C7 Company, LLC is a California limited liability company owned and led by Courtney Cline. We provide commercial services to federal agencies, combining hands-on contract management with a network of qualified service providers.</p>
+      <div class="sec-head">
+        <div class="eyebrow">Capability Statement</div>
+        <h2>C7 Company at a glance.</h2>
+        <p>Download our one-page capability statement for an overview of C7 Company, our core competencies, differentiators, and proposed NAICS codes.</p>
+      </div>
+      <div class="capdoc-actions">
+        <a class="btn" href="/c7-capability-statement.pdf" download="C7-Company-Capability-Statement.pdf" type="application/pdf">Download Capability Statement (PDF)</a>
+        <small>One page &middot; PDF</small>
+      </div>
     </div>
-    <div>
-      <p>Behind every contract is a team of people who need their workplace to function, day in and day out. We take that responsibility personally, and we built C7 around dependable service, clear communication, and care for the facilities that support our customers' missions.</p>
-    </div>
-   </div>
+    <a class="doc-preview" href="/c7-capability-statement.pdf" target="_blank" rel="noopener" aria-label="View the C7 Company capability statement PDF (opens in a new tab)">
+      <div class="dp-head"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#1d5653"/><path d="M25.5 13.2A9 9 0 1 0 25.5 26.8" fill="none" stroke="#f4efe6" stroke-width="3.6" stroke-linecap="round"/><path d="M22.5 12.5h9.5l-6 15" fill="none" stroke="#d98e5f" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>Capability Statement</strong><span>C7 Company, LLC</span></div></div>
+      <div class="dp-body">
+        <ul>
+          <li>Facilities Support Services</li>
+          <li>Janitorial &amp; Custodial</li>
+          <li>Grounds Maintenance</li>
+          <li>Moving &amp; Relocation</li>
+          <li>Supply &amp; Logistics Support</li>
+          <li>Administrative Support</li>
+        </ul>
+        <div class="dp-foot">Woman-Owned Small Business &middot; California</div>
+      </div>
+    </a>
+  </div>
+</section>
 
-   <div class="team-head">
-     <h3>Meet the Team</h3>
-   </div>
-   <div class="team">
-    <div class="person">
-      <div class="person-top">
-        <div class="mono" aria-hidden="true">CC</div>
-        <div><h3>Courtney Cline</h3>
-        <div class="role">Founder &amp; Owner</div></div>
+<section id="teaming" class="alt">
+  <div class="wrap partner-layout">
+    <div>
+      <div class="sec-head">
+        <div class="eyebrow">Teaming Partners</div>
+        <h2>Join the C7 partner network.</h2>
+        <p>We welcome service companies interested in working with C7 Company on federal commercial services. Tell us what you do and where you work so we can consider your company for future requirements.</p>
       </div>
-      <p>Courtney owns and directs C7 Company, where she brings her background in finance and commercial real estate to contract management, partner coordination, and customer relationships. She is a Finance Manager at Panattoni Development Company, a commercial real estate developer specializing in industrial, office, and build-to-suit projects. She has held a California real estate license since 2016 and has been a California-licensed real estate broker since 2021.</p>
-      <ul class="person-list">
-        <li>Finance Manager, Panattoni Development Company</li>
-        <li>California Real Estate Broker since 2021, Department of Real Estate</li>
-        <li>Education: University of Southern California</li>
+      <ul class="partner-list" aria-label="Service companies we invite">
+        <li>Janitorial</li><li>Grounds maintenance</li><li>Facilities trades</li><li>Moving and relocation</li><li>Logistics</li><li>Administrative staffing</li>
       </ul>
+      <p class="partner-note">Submitting this form is an expression of interest. It does not create a teaming agreement or guarantee work.</p>
     </div>
-    <div class="person">
-      <div class="person-top">
-        <div class="mono" aria-hidden="true">BB</div>
-        <div><h3>Benjamin Bischer</h3>
-        <div class="role">Operations &amp; Federal Contracting</div></div>
+
+<!-- TEMPORARY: This form sends to benjamin@bischergroup.com via mailto:. Replace the destination here and in the teaming form script below, or connect a form backend, once C7 has its own email address or form backend. -->
+    <form id="teaming-form" class="partner-form" action="mailto:benjamin@bischergroup.com?subject=C7%20Teaming%20Partner%20Interest&amp;body=C7%20Company%2C%20LLC%20-%20Teaming%20Partner%20Interest%0A%0A" method="post" enctype="text/plain" aria-labelledby="partner-form-title">
+      <h3 id="partner-form-title" style="color:var(--ink);font-size:1.5rem;font-weight:600;margin-bottom:8px">Teaming Partner Sign-Up</h3>
+      <p class="required-note">Fields marked * are required.</p>
+      <div class="form-grid">
+        <div><label for="tp-company">Company name *</label><input id="tp-company" name="Company name" data-label="Company name" type="text" autocomplete="organization" required maxlength="150"></div>
+        <div><label for="tp-contact">Contact name *</label><input id="tp-contact" name="Contact name" data-label="Contact name" type="text" autocomplete="name" required maxlength="150"></div>
+        <div><label for="tp-email">Email *</label><input id="tp-email" name="Email" data-label="Email" type="email" autocomplete="email" required maxlength="254"></div>
+        <div><label for="tp-phone">Phone *</label><input id="tp-phone" name="Phone" data-label="Phone" type="tel" autocomplete="tel" required maxlength="40"></div>
+        <div><label for="tp-city">City / State *</label><input id="tp-city" name="City / State" data-label="City / State" type="text" placeholder="City, State" required maxlength="150"></div>
+        <div><label for="tp-uei">UEI <span class="opt">(optional)</span></label><input id="tp-uei" name="UEI" data-label="UEI" type="text" autocomplete="off" maxlength="12"></div>
+        <fieldset class="full" id="tp-services">
+          <legend>Services offered * <span class="opt">Select all that apply</span></legend>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="Services offered" value="Facilities Support Services"> Facilities Support Services</label>
+            <label class="choice"><input type="checkbox" name="Services offered" value="Janitorial &amp; Custodial"> Janitorial &amp; Custodial</label>
+            <label class="choice"><input type="checkbox" name="Services offered" value="Grounds Maintenance"> Grounds Maintenance</label>
+            <label class="choice"><input type="checkbox" name="Services offered" value="Moving &amp; Relocation"> Moving &amp; Relocation</label>
+            <label class="choice"><input type="checkbox" name="Services offered" value="Supply &amp; Logistics Support"> Supply &amp; Logistics Support</label>
+            <label class="choice"><input type="checkbox" name="Services offered" value="Administrative Support"> Administrative Support</label>
+            <label class="choice"><input type="checkbox" name="Services offered" value="Other"> Other</label>
+          </div>
+        </fieldset>
+        <div class="full"><label for="tp-area">Service area *</label><input id="tp-area" name="Service area" data-label="Service area" type="text" placeholder="Cities, counties, states, or regions you serve" required maxlength="300"></div>
+        <fieldset class="full">
+          <legend>Small business types <span class="opt">(optional; select all that apply)</span></legend>
+          <div class="choices types">
+            <label class="choice"><input type="checkbox" name="Small business types" value="SDVOSB"> SDVOSB</label>
+            <label class="choice"><input type="checkbox" name="Small business types" value="VOSB"> VOSB</label>
+            <label class="choice"><input type="checkbox" name="Small business types" value="WOSB"> WOSB</label>
+            <label class="choice"><input type="checkbox" name="Small business types" value="HUBZone"> HUBZone</label>
+            <label class="choice"><input type="checkbox" name="Small business types" value="8(a)"> 8(a)</label>
+            <label class="choice"><input type="checkbox" name="Small business types" value="Small business"> Small business</label>
+            <label class="choice"><input type="checkbox" name="Small business types" value="Other"> Other</label>
+          </div>
+        </fieldset>
+        <div class="full"><label for="tp-credentials">Certifications, licenses, and insurance <span class="opt">(optional)</span></label><textarea id="tp-credentials" name="Certifications, licenses, and insurance" data-label="Certifications, licenses, and insurance" rows="3" placeholder="List relevant certifications, licenses, and insurance coverage" maxlength="800"></textarea></div>
+        <div class="full"><label for="tp-message">Message <span class="opt">(optional)</span></label><textarea id="tp-message" name="Message" data-label="Message" rows="3" maxlength="1000"></textarea></div>
       </div>
-      <p>Benjamin supports Courtney with day-to-day operations and federal contracting. He earned his BS in Business Administration with a concentration in finance from the University of Southern California and worked as a credit analyst at Pacific Life and Western Alliance Bank, assessing financial risk and preparing credit analyses and portfolio reports. He is a Partner and partial owner at Bischer Safes &amp; Secure Locksmith, LLC, an SBA VetCert service-disabled veteran-owned small business, and Principal of Bischer Group, where he handles federal contracting, pricing and quoting, and West Coast operations. Through that prior work, he gained federal contracting experience at military sites including Andersen AFB (Guam), JBSA-Lackland, and MCAS New River. Benjamin is a U.S. Marine Corps veteran (2008&ndash;2013).</p>
-      <ul class="person-list">
-        <li>Former Credit Analyst, Pacific Life and Western Alliance Bank</li>
-        <li>Lockmasters-trained safe, vault, and SCIF technician; licensed locksmith in California, North Carolina, and Virginia</li>
-        <li>Education: University of Southern California</li>
-      </ul>
-    </div>
-   </div>
+      <button class="btn" type="submit">Send Teaming Interest</button>
+      <p class="form-submit-note">Submitting this form opens your email app with the details filled in. Review the message and send it from your email app to complete your sign-up.</p>
+      <noscript><p class="form-submit-note">If the form does not open your email app, <a style="text-decoration:underline" href="mailto:benjamin@bischergroup.com?subject=C7%20Teaming%20Partner%20Interest&amp;body=C7%20Company%2C%20LLC%20-%20Teaming%20Partner%20Interest%0A%0A">email C7 Company directly</a>.</p></noscript>
+      <div id="tp-status" class="form-status" role="status" aria-live="polite"></div>
+    </form>
+<!-- END TEMPORARY teaming form -->
   </div>
 </section>
 
@@ -525,5 +592,76 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   </div>
 </footer>
 <script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+<script>
+/* TEMPORARY: teaming partner form destination. Replace once C7 has its own email / form backend. */
+(function(){
+  var form=document.getElementById('teaming-form');
+  if(!form)return;
+  var destination='benjamin@bischergroup.com';
+  var services=Array.prototype.slice.call(form.querySelectorAll('input[name="Services offered"]'));
+  var status=document.getElementById('tp-status');
+  function validateServices(){
+    var any=services.some(function(c){return c.checked;});
+    services[0].setCustomValidity(any?'':'Select at least one service offered.');
+  }
+  services.forEach(function(c){c.addEventListener('change',validateServices);});
+  form.addEventListener('reset',function(){setTimeout(validateServices,0);});
+  validateServices();
+  function fieldValue(name){
+    var el=Array.prototype.find.call(form.querySelectorAll('[data-label]'),function(e){return e.getAttribute('data-label')===name;});
+    return el?el.value.trim():'';
+  }
+  function checked(name){
+    return Array.prototype.filter.call(form.querySelectorAll('input[type="checkbox"]'),function(c){return c.name===name&&c.checked;}).map(function(c){return c.value;}).join(', ');
+  }
+  form.addEventListener('submit',function(event){
+    event.preventDefault();
+    validateServices();
+    ['tp-company','tp-contact','tp-phone','tp-city','tp-area'].forEach(function(id){
+      var el=document.getElementById(id);
+      el.setCustomValidity(el.value.trim()?'':'Please fill out this field.');
+    });
+    if(!form.reportValidity())return;
+    var company=fieldValue('Company name').replace(/[\r\n]+/g,' ');
+    var subject='C7 Teaming Partner Interest - '+company;
+    var order=['Company name','Contact name','Email','Phone','City / State','Services offered','Service area','Small business types','UEI','Certifications, licenses, and insurance','Message'];
+    var lines=['C7 Company, LLC - Teaming Partner Interest',''];
+    order.forEach(function(label){
+      var value=(label==='Services offered'||label==='Small business types')?checked(label):fieldValue(label);
+      lines.push(label+': '+(value||'Not provided'));
+    });
+    var body=lines.join('\r\n');
+    var url='mailto:'+destination+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+    status.textContent='Your email app should now be open. Send the prepared message there to complete your sign-up. If it did not open, copy the details below into an email.';
+    var old=document.getElementById('tp-fallback');
+    if(old)old.remove();
+    var fallback=document.createElement('div');
+    fallback.id='tp-fallback';
+    var link=document.createElement('a');
+    link.href=url;link.textContent='Reopen email';link.style.textDecoration='underline';
+    fallback.appendChild(link);
+    if(url.length>1900){
+      var warn=document.createElement('p');
+      warn.textContent='This message is long, and some email apps may shorten it. You can copy the full text below.';
+      fallback.appendChild(warn);
+    }
+    var details=document.createElement('details');
+    if(url.length>1900)details.open=true;
+    var summary=document.createElement('summary');
+    summary.textContent='Show email details';
+    summary.style.cursor='pointer';
+    var pre=document.createElement('textarea');
+    pre.readOnly=true;pre.rows=10;pre.setAttribute('aria-label','Prepared email details');
+    pre.style.marginTop='8px';
+    pre.value='To: '+destination+'\nSubject: '+subject+'\n\n'+lines.join('\n');
+    details.appendChild(summary);details.appendChild(pre);fallback.appendChild(details);
+    status.appendChild(document.createElement('div')).appendChild(fallback);
+    window.location.href=url;
+  });
+  form.addEventListener('input',function(event){
+    if(event.target.setCustomValidity && event.target.type!=='checkbox')event.target.setCustomValidity('');
+  });
+})();
+</script>
 </body>
 </html>
